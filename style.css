@@ -1,0 +1,171 @@
+/*====================================================
+  SHAYMA'S PAGE - Styles
+  Made with love by Cleophas
+====================================================*/
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a1a;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+
+/*----- INTRO SECTION -----*/
+#intro {
+  background: transparent;
+
+}
+
+#her-name {
+  font-size: 5rem;
+  color: #ff9ecd;
+  text-shadow: 0 0 20px #ff9ecd, 0 0 40px #ff69b4;
+  letter-spacing: 8px;
+  margin-bottom: 20px;
+}
+
+#her-subtitle {
+  font-size: 1.2rem;
+  color: #a8d8ff;
+  font-style: italic;
+  letter-spacing: 2px;
+}
+
+#birthday {
+  background: transparent;
+}
+
+#birthday h2 {
+  font-size: 2.5rem;
+  color: #a8d8ff;
+  text-shadow:  0 0 20px #a8d8ff, 0 0 40px #4fa3e0;
+  margin-bottom: 20px;
+}
+
+#birthday p {
+  font-size: 1.1rem;
+  color: #d4b8ff;
+  max-width: 500px;
+  line-height: 1.8;
+}
+
+
+/*----- REASONS SECTION ----*/
+#reasons {
+  background: transparent;
+}
+
+#reasons h2 {
+  font-size: 36px;
+  color: rgb(255, 158, 205);
+  text-shadow: 0 0 20px rgb(255, 158, 205), 0 0 40px rgb(255, 105, 180);
+  margin-bottom: 40px;
+}
+
+
+/*-----CONFESSION SECTION -----*/
+#confession {
+  background: transparent;
+}
+
+#confession-text {
+  font-size: 42px;
+  color: rgb(255, 158, 205);
+  text-shadow: 0 0 20px rgb(255, 158, 205), 0 0 60px rgb(255, 105, 180);
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+#signed {
+  font-size: 24px;
+  color: rgb(168, 216, 255);
+  letter-spacing: 4px;
+}
+
+/*---- MOON -----*/
+#moon {
+  position: fixed;
+  top: 60px;
+  right: 80px;
+  width: 80px;
+  height: 80px;
+  background-color: transparent;
+  border-radius: 50%;
+  box-shadow: -20px 0px 0px 10px rgb(255, 240, 180);
+  filter: drop-shadow(0 0 15px rgb(255, 240, 180))
+  drop-shadow(0 0 40px rgb(255, 220, 100));
+  z-index: 1;
+  animation: moonGlow infinite ease-in-out 10s;
+}
+
+@keyframes moonGlow {
+  0% {filter: drop-shadow(0 0 15px rgb(255, 240, 180)) drop-shadow(0 0 40px rgb(255, 220, 100));}
+  50% {filter: drop-shadow(0 0 30px rgb(255, 240, 180)) drop-shadow(0 0 80px rgb(255, 220, 100));}
+  100% {filter: drop-shadow(0 0 15px rgb(255, 240, 180)) drop-shadow(0 0 40px rgb(255, 220, 100));}
+}
+
+
+/*----- STARS CONTAINER -----*/
+#stars-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+
+/*----- STARS -----*/
+.star {
+  position: absolute;
+  color: rgb(255, 255, 255);
+  border-radius: 50%;
+  animation: twinkle infinite ease-in-out;
+  user-select: none;
+}
+
+.star-small {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 50%;
+  animation: twinkle-small infinite ease-in-out;
+  user-select: none;
+}
+
+@keyframes twinkle-small {
+  0% {opacity: 0.1; box-shadow: none;}
+  50% {opacity: 1; box-shadow: 0 0 6px rgb(255, 255, 255), 0 0 20px rgb(200, 200, 255);}
+  100% {opacity: 0.1; box-shadow: none;}
+}
+
+@keyframes twinkle {
+  0% {opacity: 0.3; transform: scale(1); text-shadow: none;}
+  50% {opacity: 1; transform: scale(1.4); text-shadow: 0 0 10px rgb(255, 255, 255), 0 0 20px rgb(200, 200, 255), 0 0 40px rgb(180, 180, 255);}
+  100% {opacity: 0.3; transform: scale(1); text-shadow: none;}
+}
